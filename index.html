@@ -1,124 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0b1020" />
-  <meta name="description" content="Jerico — Java Backend Developer specializing in Spring Boot, microservices, Kafka and REST APIs." />
-  <title>Jerico | Java Backend Developer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="description" content="Jerico M — Java Backend Developer specializing in Spring Boot, microservices, Kafka, Redis and cloud-native platforms.">
+  <title>Jerico M | Java Backend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">J</span><span>jerico<span class="accent">.dev</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="availability"><span class="pulse"></span> OPEN TO BACKEND OPPORTUNITIES</div>
-        <p class="eyebrow">HELLO, I'M JERICO</p>
-        <h1>Building reliable<br><span class="gradient-text">backend systems.</span></h1>
-        <p class="hero-description">Java Backend Developer with 3+ years of experience building REST APIs, microservices and enterprise applications. I turn complex requirements into maintainable, production-ready solutions.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-secondary" href="#contact">Get in touch</a>
+<header class="header">
+  <a class="logo" href="#top"><span class="logo-mark">JM</span><span>Jerico M<span class="dot">.</span></span></a>
+  <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact ↗</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-main">
+      <div class="availability"><span></span> JAVA BACKEND ENGINEER · BENGALURU, INDIA</div>
+      <p class="kicker">HELLO, I'M JERICO M</p>
+      <h1>Engineering<br><em>reliable systems</em><br>at scale.</h1>
+      <p class="hero-summary">Java Backend Developer with 3+ years of experience building Spring Boot microservices for large-scale telecom platforms. I work across API design, event-driven systems, data, security, deployment and production observability.</p>
+      <div class="actions"><a class="btn primary" href="#experience">Explore experience <span>↘</span></a><a class="btn ghost" href="assets/Jerico-M-Resume.pdf" target="_blank" rel="noopener">View résumé ↗</a></div>
+      <div class="quick-facts"><div><strong>3+</strong><span>Years in backend engineering</span></div><i></i><div><strong>Java 21</strong><span>Core technology</span></div><i></i><div><strong>Telecom</strong><span>Large-scale platforms</span></div></div>
+    </div>
+    <div class="hero-side">
+      <div class="architecture-card">
+        <div class="card-head"><span class="lights"><b></b><b></b><b></b></span><span>backend-engineer.java</span><span>⌘</span></div>
+        <div class="code">
+          <p><small>01</small><span class="kw">public class</span> <span class="type">BackendEngineer</span> {</p>
+          <p><small>02</small>&nbsp; <span class="kw">private final</span> String stack =</p>
+          <p><small>03</small>&nbsp;&nbsp; <span class="str">"Java · Spring Boot"</span>;</p>
+          <p><small>04</small>&nbsp; <span class="kw">private final</span> String focus =</p>
+          <p><small>05</small>&nbsp;&nbsp; <span class="str">"Distributed Systems"</span>;</p>
+          <p><small>06</small></p>
+          <p><small>07</small>&nbsp; <span class="kw">void</span> <span class="fn">deliver</span>() {</p>
+          <p><small>08</small>&nbsp;&nbsp; designForScale();</p>
+          <p><small>09</small>&nbsp;&nbsp; secureEveryLayer();</p>
+          <p><small>10</small>&nbsp;&nbsp; observeInProduction();</p>
+          <p><small>11</small>&nbsp; }</p><p><small>12</small>}</p>
         </div>
-        <div class="hero-meta"><span><b>3+</b> years experience</span><i></i><span><b>Java</b> backend focus</span><i></i><span><b>India</b> · Bengaluru</span></div>
+        <div class="card-foot"><span><b></b> Systems operational</span><span>Java 21</span></div>
       </div>
-      <div class="hero-visual">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="code-card">
-          <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>Developer.java</span><span class="code-lock">⌘</span></div>
-          <div class="code-body">
-            <div><span class="ln">01</span><span class="purple">public class</span> <span class="yellow">Developer</span> {</div>
-            <div><span class="ln">02</span>&nbsp;&nbsp;<span class="purple">private final</span> String role =</div>
-            <div><span class="ln">03</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">"Java Backend Developer"</span>;</div>
-            <div><span class="ln">04</span></div>
-            <div><span class="ln">05</span>&nbsp;&nbsp;<span class="purple">void</span> <span class="blue">build</span>() {</div>
-            <div><span class="ln">06</span>&nbsp;&nbsp;&nbsp;&nbsp;designReliableSystems();</div>
-            <div><span class="ln">07</span>&nbsp;&nbsp;&nbsp;&nbsp;writeCleanCode();</div>
-            <div><span class="ln">08</span>&nbsp;&nbsp;&nbsp;&nbsp;shipWithConfidence();</div>
-            <div><span class="ln">09</span>&nbsp;&nbsp;}</div>
-            <div><span class="ln">10</span>}</div>
-          </div>
-          <div class="code-footer"><span><span class="status-dot"></span> Ready to build</span><span>UTF-8&nbsp; · &nbsp;Java</span></div>
-        </div>
-        <div class="floating-chip chip-java"><span>☕</span> Java</div>
-        <div class="floating-chip chip-spring"><span>✳</span> Spring Boot</div>
-        <div class="floating-chip chip-kafka"><span>◈</span> Kafka</div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
+      <div class="tech-float tf-one">☕ &nbsp;Spring Boot</div><div class="tech-float tf-two">◈ &nbsp;Apache Kafka</div><div class="tech-float tf-three">☁ &nbsp;Kubernetes</div>
+    </div>
+    <a class="scroll" href="#about">SCROLL TO DISCOVER ↓</a>
+  </section>
 
-    <section class="section about-section" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Engineering with <span class="gradient-text">purpose.</span></h2></div>
-      <div class="about-grid">
-        <div class="about-lead"><p class="large-copy">I’m a backend engineer who enjoys solving real business problems through clean architecture, thoughtful API design and dependable services.</p><p>My work spans enterprise application development, database-driven workflows, service integrations and event-driven communication. I value readable code, practical design decisions and continuous learning.</p></div>
-        <div class="about-facts">
-          <div class="fact"><span class="fact-icon">⌘</span><div><b>Backend first</b><small>API design, business logic and service architecture</small></div></div>
-          <div class="fact"><span class="fact-icon">◇</span><div><b>Built for scale</b><small>Microservices and asynchronous communication</small></div></div>
-          <div class="fact"><span class="fact-icon">↗</span><div><b>Always improving</b><small>Learning cloud, containers and system design</small></div></div>
-        </div>
+  <section class="section wrap" id="about">
+    <div class="section-title"><span>01 / ABOUT</span><h2>Backend engineering,<br><em>end to end.</em></h2></div>
+    <div class="about-layout">
+      <div class="about-copy"><p class="lead">I build backend services that connect business workflows with dependable, secure and observable technology.</p><p>My experience includes developing Spring Boot microservices for telecom platforms, designing REST APIs, integrating Kafka-based event pipelines, improving data access with PostgreSQL and Redis, and deploying containerized workloads on Kubernetes.</p><p>I enjoy taking ownership through the full software lifecycle—from understanding requirements and designing solutions to testing, release and production monitoring.</p></div>
+      <div class="about-highlights">
+        <article><span>01</span><div><b>Service architecture</b><small>Spring Boot · Microservices · REST APIs</small></div></article>
+        <article><span>02</span><div><b>Distributed data flows</b><small>Kafka · Redis · PostgreSQL</small></div></article>
+        <article><span>03</span><div><b>Cloud-native delivery</b><small>Docker · Kubernetes · GitOps</small></div></article>
+        <article><span>04</span><div><b>Production reliability</b><small>Prometheus · Grafana · ELK · Jaeger</small></div></article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Technologies I <span class="gradient-text">work with.</span></h2><p class="section-subtitle">A practical toolkit for building and operating backend applications.</p></div>
-      <div class="skill-groups">
-        <article class="skill-card"><div class="skill-icon">☕</div><h3>Backend</h3><div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring MVC</span><span>REST APIs</span><span>Microservices</span><span>Hibernate / JPA</span></div></article>
-        <article class="skill-card"><div class="skill-icon">⇄</div><h3>Messaging & Integration</h3><div class="tags"><span>Apache Kafka</span><span>Event-driven systems</span><span>API integration</span></div></article>
-        <article class="skill-card"><div class="skill-icon">▤</div><h3>Databases</h3><div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>SQL</span><span>Schema design</span><span>DB migrations</span></div></article>
-        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud & DevOps</h3><div class="tags"><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Git</span><span>Maven</span><span>CI/CD</span></div></article>
-        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Development Practices</h3><div class="tags"><span>OOP</span><span>Clean Code</span><span>Debugging</span><span>Code Reviews</span><span>Agile</span></div></article>
-      </div>
-    </section>
+  <section class="section expertise" id="expertise">
+    <div class="section-title"><span>02 / TECHNICAL EXPERTISE</span><h2>The tools behind<br><em>the systems.</em></h2><p>Technologies and practices reflected in my professional experience.</p></div>
+    <div class="skills-grid">
+      <article class="skill"><div class="skill-symbol">☕</div><h3>Languages & Backend</h3><div class="pills"><span>Java 21</span><span>Core Java</span><span>Concurrency</span><span>Streams</span><span>Records</span><span>Spring Boot</span><span>Spring MVC</span><span>Hibernate / JPA</span></div></article>
+      <article class="skill"><div class="skill-symbol">⌁</div><h3>API & Security</h3><div class="pills"><span>REST APIs</span><span>Microservices</span><span>JWT</span><span>OAuth2</span><span>Keycloak</span><span>LDAP</span><span>HashiCorp Vault</span></div></article>
+      <article class="skill"><div class="skill-symbol">▤</div><h3>Data & Messaging</h3><div class="pills"><span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>Query optimisation</span><span>Indexing</span><span>PgBouncer</span><span>Kafka</span><span>Zookeeper</span><span>Redis</span><span>Redis Sentinel</span><span>Redis Cluster</span></div></article>
+      <article class="skill"><div class="skill-symbol">☁</div><h3>Containers & Cloud</h3><div class="pills"><span>Docker</span><span>Kubernetes</span><span>Rancher</span><span>OpenShift</span><span>Helm</span><span>HPA</span><span>NGINX</span><span>HAProxy</span><span>Harbor</span><span>AWS EC2</span><span>EKS</span><span>IAM</span><span>S3</span><span>CloudWatch</span></div></article>
+      <article class="skill"><div class="skill-symbol">⇢</div><h3>CI/CD & GitOps</h3><div class="pills"><span>Jenkins</span><span>ArgoCD</span><span>GitOps</span><span>GitLab</span><span>GitHub</span><span>Maven</span></div></article>
+      <article class="skill"><div class="skill-symbol">◉</div><h3>Observability & Quality</h3><div class="pills"><span>Prometheus</span><span>Grafana</span><span>AlertManager</span><span>ELK Stack</span><span>Jaeger</span><span>JUnit</span><span>Swagger / OpenAPI</span><span>Postman</span></div></article>
+    </div>
+  </section>
 
-    <section class="section experience-section" id="experience">
-      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>What I’ve been <span class="gradient-text">building.</span></h2></div>
-      <div class="timeline">
-        <div class="timeline-marker"><span></span></div>
-        <article class="experience-card">
-          <div class="experience-top"><div><h3>Java Backend Developer</h3><p class="muted">Enterprise software development</p></div><span class="date-pill">3+ YEARS</span></div>
-          <ul>
-            <li>Developed and maintained REST APIs using Java and Spring Boot for enterprise business workflows.</li>
-            <li>Worked on modular business applications, including corporate workflows and network-service management.</li>
-            <li>Implemented database changes, SQL queries and migration-related fixes across application modules.</li>
-            <li>Worked with Kafka-based communication patterns and integrations across backend services.</li>
-            <li>Collaborated with frontend, QA and product teams to deliver and troubleshoot end-to-end features.</li>
-          </ul>
-          <p class="experience-note">Add your employer name, exact dates and measurable achievements before publishing.</p>
+  <section class="section" id="experience">
+    <div class="section-title"><span>03 / PROFESSIONAL EXPERIENCE</span><h2>Experience built<br><em>in production.</em></h2></div>
+    <div class="career">
+      <div class="career-line"><span></span></div>
+      <div class="jobs">
+        <article class="job">
+          <div class="job-head"><div><h3>Associate Software Engineer</h3><p>RICT India Pvt. Ltd. <span>· Bengaluru</span></p></div><time>DEC 2025 — PRESENT</time></div>
+          <div class="project-label">PROJECT · KFON BSS — KERALA FIBRE OPTIC NETWORK</div>
+          <ul><li>Designed and developed Spring Boot microservices for subscriber management, billing and package allocation, owning features across the full SDLC.</li><li>Built event-driven subscriber data pipelines with Apache Kafka and Zookeeper; monitored topics and consumer lag using Kafdrop and Kafka Manager.</li><li>Implemented Redis Cluster and Redis Sentinel caching to reduce database load and improve response times for high-frequency subscriber queries.</li><li>Implemented authentication and authorisation with Keycloak, SSO, OAuth2, LDAP integration and JWT.</li><li>Deployed services on Kubernetes (Rancher) with Horizontal Pod Autoscalers; configured NGINX ingress and HAProxy for load balancing and zero-downtime releases.</li><li>Automated delivery with Jenkins and ArgoCD (GitOps); managed container images in Harbor and TLS certificates with cert-manager.</li><li>Set up Prometheus/Grafana dashboards with AlertManager, Jaeger tracing and ELK-based centralised logging across services.</li></ul>
+          <div class="pills"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Keycloak</span><span>Kubernetes</span><span>ArgoCD</span><span>Observability</span></div>
+        </article>
+        <article class="job">
+          <div class="job-head"><div><h3>Associate Software Engineer</h3><p>SRIT India Pvt. Ltd. <span>· Bengaluru</span></p></div><time>JUN 2023 — DEC 2025</time></div>
+          <div class="project-label">PROJECT · BSNL RCONNECT — NATIONAL TELECOM SERVICE PLATFORM</div>
+          <ul><li>Developed and maintained scalable Java/Spring Boot backend services supporting national-scale telecom subscriber management.</li><li>Built RESTful APIs for telecom service management and third-party integrations; secured endpoints with JWT authentication.</li><li>Integrated PostgreSQL with PgBouncer connection pooling to optimise database performance under high-concurrency workloads.</li><li>Added Redis caching for frequently accessed subscriber data, reducing API response time and backend latency.</li><li>Containerised and deployed microservices with Docker and Kubernetes, using NGINX ingress for API routing and load distribution.</li><li>Built and maintained Jenkins CI/CD pipelines for automated build, test and deployment aligned with Agile sprints.</li><li>Set up Prometheus and Grafana monitoring with AlertManager rules for proactive incident detection.</li><li>Wrote unit and integration tests with JUnit; participated in code reviews applying SOLID principles and clean architecture.</li></ul>
+          <div class="pills"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>PgBouncer</span><span>Redis</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>JUnit</span></div>
+        </article>
+        <article class="job">
+          <div class="job-head"><div><h3>Software Engineer Intern</h3><p>SRIT India Pvt. Ltd. <span>· Bengaluru</span></p></div><time>DEC 2022 — MAY 2023</time></div>
+          <div class="project-label">PROJECT · BSNL RCONNECT</div>
+          <ul><li>Developed Java/Spring Boot backend modules and REST APIs.</li><li>Fixed backend issues to improve application stability and documented API contracts and deployment procedures.</li></ul>
+          <div class="pills"><span>Java</span><span>Spring Boot</span><span>REST APIs</span></div>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section projects-section" id="projects">
-      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">problem solving.</span></h2><p class="section-subtitle">Descriptions are intentionally generalized. Add public repository links where available; do not publish confidential code or business data.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-featured"><div class="project-number">01</div><div class="project-content"><div class="project-type">ENTERPRISE APPLICATION</div><h3>Business Support Platform</h3><p>Backend development for modular enterprise workflows, including corporate services, package-related operations, role migration and data-driven processes.</p><div class="project-stack"><span>Java</span><span>Spring Boot</span><span>REST API</span><span>SQL</span></div></div><div class="project-arrow">↗</div></article>
-        <article class="project-card"><div class="project-number">02</div><div class="project-content"><div class="project-type">DOMAIN MODULE</div><h3>Network Service Management</h3><p>Designed and enhanced backend APIs supporting network-service workflows, validations and database operations.</p><div class="project-stack"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div></div><div class="project-arrow">↗</div></article>
-        <article class="project-card"><div class="project-number">03</div><div class="project-content"><div class="project-type">DISTRIBUTED SYSTEMS</div><h3>Event-driven Microservices</h3><p>Worked with multiple backend services communicating through Kafka to support asynchronous business processes and service integration.</p><div class="project-stack"><span>Microservices</span><span>Kafka</span><span>Java</span></div></div><div class="project-arrow">↗</div></article>
-      </div>
-    </section>
+  <section class="section projects" id="projects">
+    <div class="section-title"><span>04 / PROJECTS</span><h2>Selected work &<br><em>engineering interests.</em></h2><p>Professional project summaries and public GitHub repositories.</p></div>
+    <div class="project-grid">
+      <article class="project-card featured-project"><div class="project-top"><span>PROFESSIONAL PROJECT · TELECOM</span><span>01</span></div><h3>KFON BSS</h3><p>Backend microservices for subscriber management, billing and package allocation in a fibre network business support platform. Work includes Kafka pipelines, Redis caching, Keycloak security, Kubernetes deployments and production observability.</p><div class="pills"><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Keycloak</span><span>Kubernetes</span><span>ArgoCD</span></div><small>RICT India Pvt. Ltd. · Dec 2025 — Present</small></article>
+      <article class="project-card"><div class="project-top"><span>PROFESSIONAL PROJECT · TELECOM</span><span>02</span></div><h3>BSNL Rconnect</h3><p>Backend services and REST APIs for telecom subscriber management and third-party integrations, with PostgreSQL, PgBouncer, Redis, Docker, Kubernetes and monitoring.</p><div class="pills"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div><small>SRIT India Pvt. Ltd. · Dec 2022 — Dec 2025</small></article>
+      <article class="project-card github-project"><div class="project-top"><span>PUBLIC REPOSITORIES · GITHUB</span><span>03</span></div><h3>Personal projects</h3><p>Explore my public repositories for hands-on experiments, learning projects and source code. The live repository list below is loaded from my GitHub profile.</p><a class="repo-link" href="https://github.com/jeric0-dev" target="_blank" rel="noopener">Visit github.com/jeric0-dev ↗</a><div id="github-status" class="github-status">Loading public repositories…</div></article>
+    </div>
+    <div id="repo-grid" class="repo-grid" aria-live="polite"></div>
+    <p class="repo-note">Repository cards are fetched directly from GitHub’s public API. If the API is temporarily unavailable, use the GitHub profile link above.</p>
+  </section>
 
-    <section class="section learning-section">
-      <div class="learning-panel"><div><p class="eyebrow">05 / CURRENT FOCUS</p><h2>Growing beyond<br><span class="gradient-text">the code.</span></h2><p>Deepening my knowledge of system design, AWS architecture, container orchestration, performance and production readiness.</p></div><div class="focus-list"><div><span>01</span> System Design & Scalability <b>↗</b></div><div><span>02</span> AWS & Cloud Architecture <b>↗</b></div><div><span>03</span> Kubernetes & Deployment <b>↗</b></div><div><span>04</span> Performance & Observability <b>↗</b></div></div></div>
-    </section>
+  <section class="section education" id="education">
+    <div class="section-title"><span>05 / EDUCATION</span><h2>Academic <em>foundation.</em></h2></div>
+    <div class="education-grid">
+      <article><span class="edu-year">2021 — 2023</span><div><h3>Master of Computer Applications</h3><p>VELS University, Chennai</p></div><span class="edu-tag">MCA</span></article>
+      <article><span class="edu-year">2018 — 2021</span><div><h3>Bachelor of Science in Computer Science</h3><p>Madras University, Chennai</p></div><span class="edu-tag">B.Sc CS</span></article>
+    </div>
+  </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="contact-card"><p class="eyebrow">06 / CONTACT</p><h2>Have a backend challenge<br>in mind? <span class="gradient-text">Let’s connect.</span></h2><p class="contact-copy">I’m interested in Java backend engineering opportunities and conversations about building reliable software.</p><div class="contact-actions"><a class="button button-primary" id="email-link" href="mailto:YOUR_EMAIL@example.com">Email me <span>↗</span></a><a class="button button-secondary" id="linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a><a class="button button-secondary" id="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></div><p class="contact-hint">Replace the placeholder email and profile links in <code>script.js</code> before publishing.</p></div>
-    </section>
-  </main>
-
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">J</span><span>jerico<span class="accent">.dev</span></span></a><p>Designed & built with care · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+  <section class="section contact" id="contact">
+    <div class="contact-panel"><span class="section-kicker">06 / GET IN TOUCH</span><h2>Let’s build something<br><em>that matters.</em></h2><p>Interested in Java backend engineering opportunities, distributed systems and building dependable products. Feel free to connect.</p><div class="contact-buttons"><a class="btn primary" href="mailto:jericochrish@gmail.com">Email Jerico ↗</a><a class="btn ghost" href="https://www.linkedin.com/in/jerico-m-qwdqjbdf/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn ghost" href="https://github.com/jeric0-dev" target="_blank" rel="noopener">GitHub ↗</a></div><div class="contact-details"><span>✉ jericochrish@gmail.com</span><span>⌖ Bengaluru, Karnataka, India</span><span>☎ +91 73395 85479</span></div></div>
+  </section>
+</main>
+<footer class="footer"><a class="logo" href="#top"><span class="logo-mark">JM</span><span>Jerico M<span class="dot">.</span></span></a><span>Java Backend Developer · Bengaluru, India</span><span>© <span id="year"></span> Jerico M</span></footer>
+<script src="script.js"></script>
 </body>
 </html>
